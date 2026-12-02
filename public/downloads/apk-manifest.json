@@ -1,0 +1,21 @@
+{
+  "namespace": "app.korvil.kai",
+  "applicationId": "app.korvil.kai",
+  "compileSdk": 35,
+  "minSdk": 24,
+  "targetSdk": 35,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkFileName": "kai-app-v1.0.0-release.apk",
+  "sourceBundleFileName": "kai-app-v1.0.0-sok-artifact.zip",
+  "hasCustomAssembleRelease": true,
+  "generatedAt": "2026-11-27T22:44:04.166Z",
+  "localApkBuilt": false,
+  "localApkUrl": null,
+  "sourceArtifactUrl": "/downloads/kai-app-v1.0.0-sok-artifact.zip",
+  "sourceArtifactBytes": 851896,
+  "apiApkDownloadUrl": "/api/sok/android/apk",
+  "apiSourceArtifactUrl": "/api/sok/android/source-artifact",
+  "zipDownloadUrl": "/api/sok/android/project.zip",
+  "staticZipUrl": "/downloads/kai-app-android.zip"
+}

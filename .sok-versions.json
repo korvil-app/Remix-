@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ver_1_1795796735871_9f92",
+    "versionNumber": 1,
+    "label": "Versão 1",
+    "createdAt": 1795796735871,
+    "summary": "Backup antes do agente (single_agent): Verificar saúde do sistema S.O.K",
+    "target": "both",
+    "source": "agent",
+    "filesCount": 45
+  }
+]

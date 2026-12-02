@@ -1,0 +1,22 @@
+{
+  "appId": "app.korvil.kai",
+  "appName": "K-AI APP",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://korvil-app.github.io/kai-app/",
+    "cleartext": false,
+    "androidScheme": "https",
+    "allowNavigation": [
+      "korvil-app.github.io",
+      "*.pollinations.ai",
+      "*.googleapis.com",
+      "*.firebaseapp.com"
+    ]
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}

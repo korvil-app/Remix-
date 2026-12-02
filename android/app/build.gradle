@@ -1,0 +1,83 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'app.korvil.kai'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "app.korvil.kai"
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName "1.0.0"
+        setProperty("archivesBaseName", "kai-app-v${versionName}")
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.13.1'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+}
+
+// Tarefa customizada para assembleRelease: empacota o código fonte do K-AI + manifesto de artefato para o S.O.K
+def sokArtifactZipName = "kai-app-v${android.defaultConfig.versionName}-sok-artifact.zip"
+def sokArtifactDir = file("${buildDir}/outputs/apk/release")
+
+tasks.register("packageKaiSourceRelease", Zip) {
+    group = "korvil"
+    description = "Empacota o código fonte do K-AI APP e gera artefato de download para o sistema S.O.K no assembleRelease."
+    archiveFileName.set(sokArtifactZipName)
+    destinationDirectory.set(sokArtifactDir)
+
+    from(rootProject.file("..")) {
+        include "sok-app/**"
+        include "src/**"
+        include "sok/**"
+        include "public/**"
+        include "index.html"
+        include "package.json"
+        include "capacitor.config.json"
+        include "vite.config.ts"
+        include "android/app/build.gradle"
+    }
+
+    doFirst {
+        sokArtifactDir.mkdirs()
+        def manifestFile = file("${sokArtifactDir}/sok-apk-artifact.json")
+        manifestFile.text = """{
+  "applicationId": "${android.defaultConfig.applicationId}",
+  "versionName": "${android.defaultConfig.versionName}",
+  "versionCode": ${android.defaultConfig.versionCode},
+  "apkFileName": "kai-app-v${android.defaultConfig.versionName}-release.apk",
+  "sourceBundleFileName": "${sokArtifactZipName}",
+  "downloadEndpoint": "/api/sok/android/apk",
+  "sourceDownloadEndpoint": "/api/sok/android/source-artifact"
+}
+"""
+    }
+}
+
+tasks.matching { it.name == "assembleRelease" }.configureEach {
+    finalizedBy("packageKaiSourceRelease")
+}
