@@ -1,0 +1,7 @@
+{
+  "nome": "Remix-",
+  "repositorio": "korvil-app/Remix-",
+  "parte_ou_funcao": "app/repositório próprio",
+  "regra": "Cada IA tem seus conteúdos, códigos, pastas e arquivos próprios no repositório dela. Nos outros repositórios ficam só pontes e comandos interligados para acompanhar, sem duplicar o mesmo conteúdo.",
+  "pontes": "pontes/todas-ias.json"
+}

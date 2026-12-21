@@ -1,0 +1,159 @@
+{
+  "regra": "Cada IA tem seus conteúdos, códigos, pastas e arquivos próprios no repositório dela. Nos outros repositórios ficam só pontes e comandos interligados para acompanhar, sem duplicar o mesmo conteúdo.",
+  "ias": [
+    {
+      "nome": "Gênesis",
+      "repositorio": "korvil-app/genesis",
+      "parte": "espírito",
+      "url": "https://korvil-app.github.io/genesis/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/genesis/main/organizacao/registro.json"
+    },
+    {
+      "nome": "ALFA",
+      "repositorio": "korvil-app/alfa",
+      "parte": "cérebro/Estrutuário/Escrituário",
+      "url": "https://korvil-app.github.io/alfa/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/alfa/main/organizacao/registro.json"
+    },
+    {
+      "nome": "Armagedom",
+      "repositorio": "korvil-app/armageddon",
+      "parte": "pele com alma/coração",
+      "url": "https://korvil-app.github.io/armageddon/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/armageddon/main/organizacao/registro.json"
+    },
+    {
+      "nome": "S.O.K",
+      "repositorio": "korvil-app/sok",
+      "parte": "sangue",
+      "url": "https://korvil-app.github.io/sok/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/sok/main/organizacao/registro.json"
+    },
+    {
+      "nome": "Kor",
+      "repositorio": "korvil-app/kor",
+      "parte": "olhos",
+      "url": "https://korvil-app.github.io/kor/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/kor/main/organizacao/registro.json"
+    },
+    {
+      "nome": "K-LONE",
+      "repositorio": "korvil-app/klone",
+      "parte": "ouvidos",
+      "url": "https://korvil-app.github.io/klone/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/klone/main/organizacao/registro.json"
+    },
+    {
+      "nome": "K-ONVERSA",
+      "repositorio": "korvil-app/konversa",
+      "parte": "boca e voz",
+      "url": "https://korvil-app.github.io/konversa/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/konversa/main/organizacao/registro.json"
+    },
+    {
+      "nome": "KOD",
+      "repositorio": "korvil-app/kod",
+      "parte": "língua",
+      "url": "https://korvil-app.github.io/kod/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/kod/main/organizacao/registro.json"
+    },
+    {
+      "nome": "K-B.D",
+      "repositorio": "korvil-app/kbd",
+      "parte": "core",
+      "url": "https://korvil-app.github.io/kbd/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/kbd/main/organizacao/registro.json"
+    },
+    {
+      "nome": "K-OMFOME",
+      "repositorio": "korvil-app/komfome",
+      "parte": "estômago",
+      "url": "https://korvil-app.github.io/komfome/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/komfome/main/organizacao/registro.json"
+    },
+    {
+      "nome": "Kai",
+      "repositorio": "korvil-app/kai",
+      "parte": "braços",
+      "url": "https://korvil-app.github.io/kai/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/kai/main/organizacao/registro.json"
+    },
+    {
+      "nome": "K-EDITOR",
+      "repositorio": "korvil-app/keditor",
+      "parte": "mãos",
+      "url": "https://korvil-app.github.io/keditor/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/keditor/main/organizacao/registro.json"
+    },
+    {
+      "nome": "Apocalipse",
+      "repositorio": "korvil-app/apocalipse",
+      "parte": "corpo e pernas",
+      "url": "https://korvil-app.github.io/apocalipse/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/apocalipse/main/organizacao/registro.json"
+    },
+    {
+      "nome": "Ômega",
+      "repositorio": "korvil-app/omega",
+      "parte": "pés",
+      "url": "https://korvil-app.github.io/omega/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/omega/main/organizacao/registro.json"
+    },
+    {
+      "nome": "KORVIL",
+      "repositorio": "korvil-app/korvil-app",
+      "parte": "armadura",
+      "url": "https://korvil-app.github.io/korvil-app/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/korvil-app/main/organizacao/registro.json"
+    },
+    {
+      "nome": "K.L",
+      "repositorio": "korvil-app/kloja",
+      "parte": "roupa/loja",
+      "url": "https://korvil-app.github.io/kloja/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/kloja/main/organizacao/registro.json"
+    },
+    {
+      "nome": "K-UANTUS",
+      "repositorio": "korvil-app/kuantus",
+      "parte": "carteira",
+      "url": "https://korvil-app.github.io/kuantus/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/kuantus/main/organizacao/registro.json"
+    },
+    {
+      "nome": "Forja",
+      "repositorio": "korvil-app/forja",
+      "parte": "mala de ferramentas",
+      "url": "https://korvil-app.github.io/forja/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/forja/main/organizacao/registro.json"
+    },
+    {
+      "nome": "K-ALMA",
+      "repositorio": "korvil-app/kalma",
+      "parte": "setor",
+      "url": "https://korvil-app.github.io/kalma/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/kalma/main/organizacao/registro.json"
+    },
+    {
+      "nome": "K-TP",
+      "repositorio": "korvil-app/ktp",
+      "parte": "setor",
+      "url": "https://korvil-app.github.io/ktp/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/ktp/main/organizacao/registro.json"
+    },
+    {
+      "nome": "K-AFORTUNADO",
+      "repositorio": "korvil-app/kafortunado",
+      "parte": "setor",
+      "url": "https://korvil-app.github.io/kafortunado/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/kafortunado/main/organizacao/registro.json"
+    },
+    {
+      "nome": "Sistema K",
+      "repositorio": "korvil-app/sistemak",
+      "parte": "setor",
+      "url": "https://korvil-app.github.io/sistemak/",
+      "registro": "https://raw.githubusercontent.com/korvil-app/sistemak/main/organizacao/registro.json"
+    }
+  ]
+}
